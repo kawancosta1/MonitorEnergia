@@ -1,0 +1,7 @@
+venv/
+backend/venv/
+monitor-energia/venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
